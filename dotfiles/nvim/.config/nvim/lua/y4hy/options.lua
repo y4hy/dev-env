@@ -11,7 +11,11 @@ opt.autoindent = true -- copy indent from current line when starting new one
 opt.smartindent = true
 opt.softtabstop = 4
 
-opt.wrap = false
+-- soft wrap: long lines continue on the next screen row (display only, file is unchanged)
+opt.wrap = true
+opt.linebreak = true -- break at word boundaries, not mid-word
+opt.breakindent = true -- wrapped rows keep the line's indentation
+opt.breakindentopt = "shift:2" -- and indent them 2 extra columns so they stand out
 
 -- search settings
 opt.ignorecase = true -- ignore case when searching
